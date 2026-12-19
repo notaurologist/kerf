@@ -13,6 +13,7 @@ Kerf is a personal planning tool for woodworking projects. Pick a template, set 
 | `docs/MILESTONES.md` | Picking up or scoping work. |
 | `docs/EXPLORATIONS.md` | Working on an issue labeled `exploration`. |
 | `docs/decisions/` | Before changing a technology or pattern. Do not relitigate recorded decisions without asking. |
+| `docs/studio-settings.md` | Using a `praxis` skill (consult, design-check, log-decision, producer). Where Kerf's rules and records live. |
 
 ## Hard rules
 
