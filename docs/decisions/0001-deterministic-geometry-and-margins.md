@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026)
 
+Outcome (2026-12-19): built in M1 and M2 and kept. Amended twice in November 2026 after use: suggested inputs with a named basis (#355), and what confirming means (#417), after the second engineering review found "until the user confirms" built as "until the form is saved".
+
 ## Context
 Kerf produces cut lists, angles, and structural sanity checks for things people hang from. A wrong number wastes wood at best. A structural result worded as "safe" claims more than a template calculation can support. See `PRODUCT.md` core principles 1 and 2.
 

@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026)
 
+Outcome (2026-12-19): kept, in production since M3. The workbench's drawings (6.3 MB, November 4, 2026) reached the function response limit; the owner chose one request per step's drawing (#635) over compressing in the function.
+
 ## Context
 Kerf needs a host for the API, the web app, and Postgres. rowing-conditions compared free hosts in its decision 0017 (October 26, 2026) and chose Vercel Hobby with Neon. Kerf's needs are smaller: one user, a handful of requests per session, and no calls to external data sources.
 

@@ -2,6 +2,8 @@
 
 Status: Accepted (owner, November 5, 2026, #677).
 
+Outcome (2026-12-19): built and kept; the shopping list uses the bounded search.
+
 ## Context
 `planLumber` groups each stock's pieces into buyable boards by first-fit decreasing, then shortens each board to the shortest length that still holds its pieces. `PRODUCT.md` called this "simple grouping, not optimization" and listed cut optimization as a non-goal of the MVP.
 

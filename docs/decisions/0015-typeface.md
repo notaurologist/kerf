@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026)
 
+Outcome (2026-12-19): built and kept; both fonts are self-hosted in `apps/web/src/ui/fonts/`.
+
 ## Context
 Numbers are most of what Kerf shows, and the shop modes are read at arm's length and from across a bench in poor light (`docs/design/README.md`, stages 2 and 3). Design stage #42 measured each candidate typeface from its font files and compared three directions: Atkinson Hyperlegible, B612, and the system font. The system font cannot be bundled (Apple's license limits SF Pro to Apple devices), so a printed plan would change face from one computer to another. A web font is a new dependency, which needs the owner's permission (AGENTS.md, hard rule 13).
 

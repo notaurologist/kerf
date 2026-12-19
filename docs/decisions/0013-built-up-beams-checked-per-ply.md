@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026). Carries out 0012.
 
+Outcome (2026-12-19): built in M2 and kept. No design source with built-up beam provisions has been adopted since.
+
 ## Context
 Decision 0012 says a built-up beam is checked as one member only under the conditions the design source sets for built-up members. Reading the NDS 2024 for M2 showed that it has none for beams. It covers built-up columns (15.3), shear in built-up components with load-bearing connections (3.4.1.4), and time-dependent deformation of layered members (3.1.4). Its repetitive member factor (4.3.9) needs three or more members joined by load-distributing elements, which a two-ply beam is not. Forum discussion of whether C_r applies to built-up beams is divided and is not a design source.
 

@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026). Decided by the owner on #205.
 
+Outcome (2026-12-19): kept. The known differences from a real browser listed below still need checks there.
+
 ## Context
 Web tests render components to an HTML string (`apps/web/src/test/render.tsx`, `renderToString`). That checks markup well, but no effect, focus move, dialog, event, or address change runs, so the error summary's focus, the leave guard, the dialog, and route changes had no test. The engineering review of 31 October 2026 traced its four High frontend findings to this gap.
 

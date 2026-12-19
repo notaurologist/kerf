@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026)
 
+Outcome (2026-12-19): kept. Extended by the owner: sessions end when the password changes (#212, October 31, 2026), and log out everywhere (#708, November 5, 2026).
+
 ## Context
 The API is reachable on the public internet (0006) and holds the owner's projects and inventory, so it needs a login. `PRODUCT.md` rules out accounts and other users. rowing-conditions has no login, so there is no existing pattern to copy. Options considered: a third-party identity provider (another service and dependency for one user), Vercel deployment protection (does not cover API calls from other clients and depends on plan), and a password checked by the API.
 

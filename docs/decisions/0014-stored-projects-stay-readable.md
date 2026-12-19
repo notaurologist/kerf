@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026)
 
+Outcome (2026-12-19): built at M3 and kept, and tightened where gaps showed: every fixture pinned by hash (#431), hash entries only ever added, checked in CI (#705), and sweep digests pinned (#706).
+
 ## Context
 Projects store their generated snapshot (`ARCHITECTURE.md`, project snapshots), so a plan never changes underneath it when a template changes (0008). The first M3 design kept only the current schemas: once a template changed the shape of what it stores, older snapshots could not be read until regenerated, which would replace their numbers. The owner asked that old designs keep working, and that migrations and backfills run as part of every release rather than by hand.
 

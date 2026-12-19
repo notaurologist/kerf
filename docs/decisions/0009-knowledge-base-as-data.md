@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026)
 
+Outcome (2026-12-19): built and kept. Design values and the knowledge base are typed modules with their source and edition, parsed by tests.
+
 ## Context
 Kerf needs reference data that is not code: methods for each operation (tools, skills, setup, technique, common mistakes, flags), expert-check categories, skills, tool types, and NDS design values with adjustment factors. `DOMAIN.md` requires design values to be sourced and versioned, not constants in code. Options were a database table edited through the app, JSON or Markdown files, or TypeScript data modules.
 
