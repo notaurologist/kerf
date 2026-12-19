@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026)
 
+Outcome (2026-12-19): kept. knip was added to `pnpm check` (#224), and every test must assert.
+
 ## Context
 The owner uses free tiers only. GitHub Actions on standard runners is free for public repositories, and this repository is public. rowing-conditions settled the same questions in its decisions 0009, 0015, and 0016.
 

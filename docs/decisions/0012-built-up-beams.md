@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026). Reverses the "built-up beams" non-goal in `PRODUCT.md` v0.4.
 
+Outcome (October 2026): kept; the swing set offers a beam of two or three plies. Its premise, that the design source sets conditions for a built-up beam acting as one member, proved wrong when NDS 2024 was read for M2, and 0013 set the check method instead.
+
 ## Context
 The first review limited the MVP to a single solid beam, because a built-up beam (boards fastened face to face) needs its own design values and fastening rules. The owner's earlier swing set used a beam of two 2x6s, and that is a likely choice for the new one.
 

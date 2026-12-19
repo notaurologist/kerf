@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026)
 
+Outcome (2026-12-19): built at M3 and kept.
+
 ## Context
 Kerf has a backend from the start (0005). `PRODUCT.md` rules out hosted backend services with database-level access rules (Supabase, Firebase) because access control is easier to reason about and test in plain API code. The owner already runs this stack in rowing-conditions.
 

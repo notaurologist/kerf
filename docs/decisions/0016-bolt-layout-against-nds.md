@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026). Decided by the owner on #93.
 
+Outcome (2026-12-19): built in template version 6 and kept. Amended in November 2026 so the starting questions suggest bolt diameters with their basis (#355, #389).
+
 ## Context
 Until template version 6, each crossbar, gusset, and beam-ply joint gave only its bolt count and the area its bolts go in (#50), so the builder laid the bolts out with an experienced builder. Cut details and build steps could not show exact holes. #93 compared three options: place bolts at NDS minimums, a plain geometric layout aid, or keep the areas.
 

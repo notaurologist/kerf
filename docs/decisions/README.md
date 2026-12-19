@@ -1,6 +1,6 @@
 # Decision Records
 
-One file per decision. Format: context, decision, consequences. Never edit a past decision to reverse it; add a new record that supersedes it and note that in the old one.
+One file per decision. Format: context, decision, consequences. Never edit a past decision to reverse it; add a new record that supersedes it and note that in the old one. Once the result is known (built and kept, amended, superseded, reversed), an Outcome line under the Status line says what happened and when.
 
 | # | Decision | Status |
 |---|---|---|

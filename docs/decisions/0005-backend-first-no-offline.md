@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026); amended for display preferences (October 2026, #155), the home-screen install (November 2026, #414), and unsent ticks (November 2026, #427)
 
+Outcome (2026-12-19): kept. Amended three times as use found gaps: a theme kept per device (#155), Home Screen use without a manifest (#414), and unsent ticks kept in the browser for stores without signal (#427).
+
 ## Context
 The first draft started with browser storage (IndexedDB) and planned to add a backend for sync later. Review found two problems. Safari can clear a site's storage after 7 days without use unless the site is installed to the home screen, which would lose data on the shop tablet. And projects designed on the laptop would need manual export and import to reach the phone. The owner prefers the robust approach over the quick one and does not want a PWA. The first draft assumed the shop has reliable internet. The lumber store may not: signal there can be weak or absent, and iOS can end a Home Screen app while it waits in the background (#427).
 

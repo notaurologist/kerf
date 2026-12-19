@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026). Decided by the owner on #207. Extended to the tool list, and delete and permanent delete left unchecked, on #426. Regeneration extended to the template version and settings on #700.
 
+Outcome (2026-12-19): kept, and extended to the tool list (#426) and to regeneration's template version and settings (#700).
+
 ## Context
 Kerf is used on several devices: the laptop for planning and editing, the phone in the store and the garage. Saves and ticks had no concurrency control.
 - **Saves.** `PUT /api/projects/:id` read the project outside its transaction and merged the fields the editor did not send from that read. A save of new parameters from one device could regenerate the plan with another device's older structural inputs, reverting them without anyone seeing it.

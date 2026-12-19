@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026)
 
+Outcome (2026-12-19): built at M0 and kept; the repository still has this shape.
+
 ## Context
 The owner's rowing-conditions project uses a pnpm workspace with `apps/api`, `apps/web`, and `packages/core`, and it has worked well for agent-driven development. Kerf has the same shape: pure domain logic (geometry, structural checks) shared by an API and a web client.
 

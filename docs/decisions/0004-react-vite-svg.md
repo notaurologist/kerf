@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026)
 
+Outcome (2026-12-19): kept. Every diagram is SVG from core's primitives, including the exploded and sub-assembly views (M5, Sub-assembly views); no 3D library was added.
+
 ## Context
 The web app needs forms (parameters, inventory, structural inputs), lists (cut list, shopping list, steps), and diagrams: isometric assembled view, exploded view, per-part cut details, and a site layout. Diagrams must be printable and readable on a phone. The options for diagrams were SVG with a hand-written isometric projection or a 3D library such as three.js.
 

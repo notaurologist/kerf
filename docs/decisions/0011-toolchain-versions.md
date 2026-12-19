@@ -2,6 +2,8 @@
 
 Status: Accepted (October 2026)
 
+Outcome (2026-12-19): kept; the installed versions still match this table.
+
 ## Context
 M0 pins exact versions (0002). Several tools have had major releases recently, so agents relying on memory will reach for the wrong APIs. The versions match rowing-conditions where the two projects share a tool, so both stay on one known-good set.
 

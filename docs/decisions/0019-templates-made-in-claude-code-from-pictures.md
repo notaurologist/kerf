@@ -2,6 +2,8 @@
 
 Status: Accepted (November 2026, #100). Amends 0008.
 
+Outcome (2026-12-19): kept. The workbench was made this way from the owner's photos (November 3, 2026, #576).
+
 ## Context
 The owner wanted to make new templates without writing code: share pictures of something they like, clarify it, agree on a design, and have it become a template. #100 asked whether that should happen inside the app, which would mean revisiting 0008.
 
